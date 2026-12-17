@@ -1,0 +1,43 @@
+2025-10-25 22:47:18,069 Namespace(sigma_min=0.05, sigma_max=0.1, discretization_steps=50, snr=0.7, guidance_scale=8.5, ema_rate=1.0, cuda='1', seed=2025, n_hid=64, n_layers=2, s_layers=2, lr=0.004, difflr=0.004, reg=0.0001, y=1, decay=0.95, decay_step=2, epoch=200, batch_size=4096, patience=7, topk=20, test_batch_size=1024, dataset='epinions', save_name='temp', model_dir='./Model/epinions/', time_type='cat', norm=True, emb_size=16)
+2025-10-25 22:47:18,069 =======================
+2025-10-25 22:48:41,808 + epoch 5 tested, elapsed 83.74s, Recall@20: 0.0166, NDCG@20: 0.0119, lr:0.003610, diff_lr:0.003610
+2025-10-25 22:50:05,495 + epoch 10 tested, elapsed 167.43s, Recall@20: 0.0299, NDCG@20: 0.0218, lr:0.003095, diff_lr:0.003095
+2025-10-25 22:51:29,807 + epoch 15 tested, elapsed 251.74s, Recall@20: 0.0309, NDCG@20: 0.0222, lr:0.002793, diff_lr:0.002793
+2025-10-25 22:52:52,800 + epoch 20 tested, elapsed 334.73s, Recall@20: 0.0337, NDCG@20: 0.0241, lr:0.002395, diff_lr:0.002395
+2025-10-25 22:54:16,389 + epoch 25 tested, elapsed 418.32s, Recall@20: 0.0343, NDCG@20: 0.0252, lr:0.002161, diff_lr:0.002161
+2025-10-25 22:55:40,856 + epoch 30 tested, elapsed 502.79s, Recall@20: 0.0358, NDCG@20: 0.0264, lr:0.001853, diff_lr:0.001853
+2025-10-25 22:57:04,705 + epoch 35 tested, elapsed 586.64s, Recall@20: 0.0371, NDCG@20: 0.0271, lr:0.001672, diff_lr:0.001672
+2025-10-25 22:58:29,849 + epoch 40 tested, elapsed 671.78s, Recall@20: 0.0364, NDCG@20: 0.0271, lr:0.001434, diff_lr:0.001434
+2025-10-25 22:59:54,496 + epoch 45 tested, elapsed 756.43s, Recall@20: 0.0385, NDCG@20: 0.0285, lr:0.001294, diff_lr:0.001294
+2025-10-25 23:01:18,165 + epoch 50 tested, elapsed 840.09s, Recall@20: 0.0379, NDCG@20: 0.0277, lr:0.001110, diff_lr:0.001110
+2025-10-25 23:02:41,249 + epoch 55 tested, elapsed 923.18s, Recall@20: 0.0385, NDCG@20: 0.0283, lr:0.001001, diff_lr:0.001001
+2025-10-25 23:04:04,995 + epoch 60 tested, elapsed 1006.93s, Recall@20: 0.0380, NDCG@20: 0.0283, lr:0.000859, diff_lr:0.000859
+2025-10-25 23:05:28,597 + epoch 65 tested, elapsed 1090.53s, Recall@20: 0.0396, NDCG@20: 0.0290, lr:0.000775, diff_lr:0.000775
+2025-10-25 23:06:51,843 + epoch 70 tested, elapsed 1173.77s, Recall@20: 0.0396, NDCG@20: 0.0295, lr:0.000664, diff_lr:0.000664
+2025-10-25 23:08:14,831 + epoch 75 tested, elapsed 1256.76s, Recall@20: 0.0403, NDCG@20: 0.0296, lr:0.000600, diff_lr:0.000600
+2025-10-25 23:09:38,450 + epoch 80 tested, elapsed 1340.38s, Recall@20: 0.0406, NDCG@20: 0.0302, lr:0.000514, diff_lr:0.000514
+2025-10-25 23:11:02,554 + epoch 85 tested, elapsed 1424.49s, Recall@20: 0.0406, NDCG@20: 0.0302, lr:0.000464, diff_lr:0.000464
+2025-10-25 23:12:26,295 + epoch 90 tested, elapsed 1508.23s, Recall@20: 0.0407, NDCG@20: 0.0301, lr:0.000398, diff_lr:0.000398
+2025-10-25 23:13:50,664 + epoch 95 tested, elapsed 1592.60s, Recall@20: 0.0419, NDCG@20: 0.0308, lr:0.000359, diff_lr:0.000359
+2025-10-25 23:15:14,123 + epoch 100 tested, elapsed 1676.05s, Recall@20: 0.0416, NDCG@20: 0.0309, lr:0.000308, diff_lr:0.000308
+2025-10-25 23:16:37,585 + epoch 105 tested, elapsed 1759.52s, Recall@20: 0.0415, NDCG@20: 0.0309, lr:0.000278, diff_lr:0.000278
+2025-10-25 23:18:00,835 + epoch 110 tested, elapsed 1842.77s, Recall@20: 0.0422, NDCG@20: 0.0312, lr:0.000238, diff_lr:0.000238
+2025-10-25 23:19:24,383 + epoch 115 tested, elapsed 1926.31s, Recall@20: 0.0423, NDCG@20: 0.0314, lr:0.000215, diff_lr:0.000215
+2025-10-25 23:20:48,494 + epoch 120 tested, elapsed 2010.43s, Recall@20: 0.0422, NDCG@20: 0.0315, lr:0.000184, diff_lr:0.000184
+2025-10-25 23:22:11,266 + epoch 125 tested, elapsed 2093.20s, Recall@20: 0.0422, NDCG@20: 0.0314, lr:0.000166, diff_lr:0.000166
+2025-10-25 23:23:34,776 + epoch 130 tested, elapsed 2176.71s, Recall@20: 0.0422, NDCG@20: 0.0314, lr:0.000143, diff_lr:0.000143
+2025-10-25 23:24:58,841 + epoch 135 tested, elapsed 2260.77s, Recall@20: 0.0429, NDCG@20: 0.0317, lr:0.000129, diff_lr:0.000129
+2025-10-25 23:26:23,333 + epoch 140 tested, elapsed 2345.26s, Recall@20: 0.0429, NDCG@20: 0.0317, lr:0.000110, diff_lr:0.000110
+2025-10-25 23:27:47,547 + epoch 145 tested, elapsed 2429.48s, Recall@20: 0.0429, NDCG@20: 0.0318, lr:0.000100, diff_lr:0.000100
+2025-10-25 23:29:11,657 + epoch 150 tested, elapsed 2513.59s, Recall@20: 0.0426, NDCG@20: 0.0315, lr:0.000085, diff_lr:0.000085
+2025-10-25 23:30:35,978 + epoch 155 tested, elapsed 2597.91s, Recall@20: 0.0429, NDCG@20: 0.0317, lr:0.000077, diff_lr:0.000077
+2025-10-25 23:31:59,692 + epoch 160 tested, elapsed 2681.62s, Recall@20: 0.0434, NDCG@20: 0.0319, lr:0.000066, diff_lr:0.000066
+2025-10-25 23:33:22,892 + epoch 165 tested, elapsed 2764.82s, Recall@20: 0.0436, NDCG@20: 0.0318, lr:0.000060, diff_lr:0.000060
+2025-10-25 23:34:47,235 + epoch 170 tested, elapsed 2849.17s, Recall@20: 0.0435, NDCG@20: 0.0319, lr:0.000051, diff_lr:0.000051
+2025-10-25 23:36:11,230 + epoch 175 tested, elapsed 2933.16s, Recall@20: 0.0433, NDCG@20: 0.0318, lr:0.000046, diff_lr:0.000046
+2025-10-25 23:37:34,850 + epoch 180 tested, elapsed 3016.78s, Recall@20: 0.0433, NDCG@20: 0.0317, lr:0.000040, diff_lr:0.000040
+2025-10-25 23:38:59,693 + epoch 185 tested, elapsed 3101.62s, Recall@20: 0.0432, NDCG@20: 0.0318, lr:0.000036, diff_lr:0.000036
+2025-10-25 23:40:23,406 + epoch 190 tested, elapsed 3185.34s, Recall@20: 0.0431, NDCG@20: 0.0318, lr:0.000031, diff_lr:0.000031
+2025-10-25 23:41:47,166 + epoch 195 tested, elapsed 3269.10s, Recall@20: 0.0431, NDCG@20: 0.0318, lr:0.000028, diff_lr:0.000028
+2025-10-25 23:43:11,503 + epoch 200 tested, elapsed 3353.43s, Recall@20: 0.0435, NDCG@20: 0.0320, lr:0.000024, diff_lr:0.000024
+2025-10-25 23:43:11,503 Best  Recall@20 0.0435, NDCG@20 0.0320

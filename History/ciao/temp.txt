@@ -1,0 +1,87 @@
+2025-10-16 23:33:35,511 Namespace(sigma_min=0.01, sigma_max=0.5, discretization_steps=50, snr=0.5, guidance_scale=12.0, ema_rate=0.99, cuda='1', seed=2025, n_hid=64, n_layers=2, s_layers=2, lr=0.004, difflr=0.002, reg=0.0001, y=0.2, decay=0.9, decay_step=5, epoch=200, batch_size=2048, patience=10, topk=20, test_batch_size=1024, dataset='ciao', save_name='temp', model_dir='./Model/ciao/', time_type='cat', norm=True, emb_size=16)
+2025-10-16 23:33:35,512 =======================
+2025-10-16 23:33:43,504 + epoch 5 tested, elapsed 7.99s, Recall@20: 0.0143, NDCG@20: 0.0076, diff_lr:0.002000
+2025-10-16 23:33:51,315 + epoch 10 tested, elapsed 15.80s, Recall@20: 0.0273, NDCG@20: 0.0153, diff_lr:0.001800
+2025-10-16 23:33:58,318 + epoch 15 tested, elapsed 22.81s, Recall@20: 0.0338, NDCG@20: 0.0207, diff_lr:0.001800
+2025-10-16 23:34:05,719 + epoch 20 tested, elapsed 30.21s, Recall@20: 0.0371, NDCG@20: 0.0217, diff_lr:0.001620
+2025-10-16 23:34:13,471 + epoch 25 tested, elapsed 37.96s, Recall@20: 0.0459, NDCG@20: 0.0274, diff_lr:0.001620
+2025-10-16 23:34:21,160 + epoch 30 tested, elapsed 45.65s, Recall@20: 0.0516, NDCG@20: 0.0316, diff_lr:0.001458
+2025-10-16 23:34:28,261 + epoch 35 tested, elapsed 52.75s, Recall@20: 0.0559, NDCG@20: 0.0345, diff_lr:0.001458
+2025-10-16 23:34:34,970 + epoch 40 tested, elapsed 59.46s, Recall@20: 0.0627, NDCG@20: 0.0382, diff_lr:0.001312
+2025-10-16 23:34:41,329 + epoch 45 tested, elapsed 65.82s, Recall@20: 0.0653, NDCG@20: 0.0387, diff_lr:0.001312
+2025-10-16 23:34:47,656 + epoch 50 tested, elapsed 72.14s, Recall@20: 0.0652, NDCG@20: 0.0409, diff_lr:0.001181
+2025-10-16 23:34:54,239 + epoch 55 tested, elapsed 78.73s, Recall@20: 0.0649, NDCG@20: 0.0407, diff_lr:0.001181
+2025-10-16 23:35:00,518 + epoch 60 tested, elapsed 85.01s, Recall@20: 0.0619, NDCG@20: 0.0398, diff_lr:0.001063
+2025-10-16 23:35:06,450 + epoch 65 tested, elapsed 90.94s, Recall@20: 0.0630, NDCG@20: 0.0398, diff_lr:0.001063
+2025-10-16 23:35:13,148 + epoch 70 tested, elapsed 97.64s, Recall@20: 0.0614, NDCG@20: 0.0395, diff_lr:0.000957
+2025-10-16 23:35:20,197 + epoch 75 tested, elapsed 104.68s, Recall@20: 0.0624, NDCG@20: 0.0394, diff_lr:0.000957
+2025-10-16 23:35:26,758 + epoch 80 tested, elapsed 111.25s, Recall@20: 0.0645, NDCG@20: 0.0404, diff_lr:0.000861
+2025-10-16 23:35:33,045 + epoch 85 tested, elapsed 117.53s, Recall@20: 0.0656, NDCG@20: 0.0405, diff_lr:0.000861
+2025-10-16 23:35:40,695 + epoch 90 tested, elapsed 125.18s, Recall@20: 0.0640, NDCG@20: 0.0403, diff_lr:0.000775
+2025-10-16 23:35:48,290 + epoch 95 tested, elapsed 132.78s, Recall@20: 0.0678, NDCG@20: 0.0415, diff_lr:0.000775
+2025-10-16 23:35:55,146 + epoch 100 tested, elapsed 139.63s, Recall@20: 0.0680, NDCG@20: 0.0415, diff_lr:0.000697
+2025-10-16 23:36:01,298 + epoch 105 tested, elapsed 145.79s, Recall@20: 0.0676, NDCG@20: 0.0416, diff_lr:0.000697
+2025-10-16 23:36:07,877 + epoch 110 tested, elapsed 152.37s, Recall@20: 0.0687, NDCG@20: 0.0418, diff_lr:0.000628
+2025-10-16 23:36:14,505 + epoch 115 tested, elapsed 158.99s, Recall@20: 0.0685, NDCG@20: 0.0422, diff_lr:0.000628
+2025-10-16 23:36:20,871 + epoch 120 tested, elapsed 165.36s, Recall@20: 0.0682, NDCG@20: 0.0418, diff_lr:0.000565
+2025-10-16 23:36:27,062 + epoch 125 tested, elapsed 171.55s, Recall@20: 0.0671, NDCG@20: 0.0410, diff_lr:0.000565
+2025-10-16 23:36:33,347 + epoch 130 tested, elapsed 177.83s, Recall@20: 0.0689, NDCG@20: 0.0419, diff_lr:0.000508
+2025-10-16 23:36:40,246 + epoch 135 tested, elapsed 184.73s, Recall@20: 0.0666, NDCG@20: 0.0412, diff_lr:0.000508
+2025-10-16 23:36:47,577 + epoch 140 tested, elapsed 192.07s, Recall@20: 0.0679, NDCG@20: 0.0418, diff_lr:0.000458
+2025-10-16 23:36:54,137 + epoch 145 tested, elapsed 198.62s, Recall@20: 0.0675, NDCG@20: 0.0417, diff_lr:0.000458
+2025-10-16 23:37:00,777 + epoch 150 tested, elapsed 205.26s, Recall@20: 0.0691, NDCG@20: 0.0424, diff_lr:0.000412
+2025-10-16 23:37:08,312 + epoch 155 tested, elapsed 212.80s, Recall@20: 0.0678, NDCG@20: 0.0418, diff_lr:0.000412
+2025-10-16 23:37:15,510 + epoch 160 tested, elapsed 220.00s, Recall@20: 0.0694, NDCG@20: 0.0424, diff_lr:0.000371
+2025-10-16 23:37:22,514 + epoch 165 tested, elapsed 227.00s, Recall@20: 0.0685, NDCG@20: 0.0426, diff_lr:0.000371
+2025-10-16 23:37:28,577 + epoch 170 tested, elapsed 233.07s, Recall@20: 0.0680, NDCG@20: 0.0422, diff_lr:0.000334
+2025-10-16 23:37:34,678 + epoch 175 tested, elapsed 239.17s, Recall@20: 0.0675, NDCG@20: 0.0420, diff_lr:0.000334
+2025-10-16 23:37:40,816 + epoch 180 tested, elapsed 245.30s, Recall@20: 0.0688, NDCG@20: 0.0426, diff_lr:0.000300
+2025-10-16 23:37:47,267 + epoch 185 tested, elapsed 251.76s, Recall@20: 0.0686, NDCG@20: 0.0426, diff_lr:0.000300
+2025-10-16 23:37:53,640 + epoch 190 tested, elapsed 258.13s, Recall@20: 0.0696, NDCG@20: 0.0428, diff_lr:0.000270
+2025-10-16 23:38:00,263 + epoch 195 tested, elapsed 264.75s, Recall@20: 0.0692, NDCG@20: 0.0424, diff_lr:0.000270
+2025-10-16 23:38:07,649 + epoch 200 tested, elapsed 272.14s, Recall@20: 0.0679, NDCG@20: 0.0421, diff_lr:0.000243
+2025-10-16 23:38:07,649 Best  Recall@20 0.0696, NDCG@20 0.0428 
+
+2025-10-16 23:38:07,698 Namespace(sigma_min=0.01, sigma_max=0.5, discretization_steps=50, snr=0.5, guidance_scale=12.0, ema_rate=0.99, cuda='1', seed=2025, n_hid=64, n_layers=2, s_layers=2, lr=0.004, difflr=0.002, reg=0.0001, y=0.4, decay=0.9, decay_step=5, epoch=200, batch_size=2048, patience=10, topk=20, test_batch_size=1024, dataset='ciao', save_name='temp', model_dir='./Model/ciao/', time_type='cat', norm=True, emb_size=16)
+2025-10-16 23:38:07,699 =======================
+2025-10-16 23:38:14,561 + epoch 5 tested, elapsed 6.86s, Recall@20: 0.0143, NDCG@20: 0.0076, diff_lr:0.002000
+2025-10-16 23:38:20,985 + epoch 10 tested, elapsed 13.29s, Recall@20: 0.0287, NDCG@20: 0.0159, diff_lr:0.001800
+2025-10-16 23:38:27,937 + epoch 15 tested, elapsed 20.24s, Recall@20: 0.0344, NDCG@20: 0.0215, diff_lr:0.001800
+2025-10-16 23:38:35,343 + epoch 20 tested, elapsed 27.64s, Recall@20: 0.0380, NDCG@20: 0.0223, diff_lr:0.001620
+2025-10-16 23:38:42,408 + epoch 25 tested, elapsed 34.71s, Recall@20: 0.0470, NDCG@20: 0.0289, diff_lr:0.001620
+2025-10-16 23:38:49,139 + epoch 30 tested, elapsed 41.44s, Recall@20: 0.0521, NDCG@20: 0.0316, diff_lr:0.001458
+2025-10-16 23:38:55,323 + epoch 35 tested, elapsed 47.62s, Recall@20: 0.0562, NDCG@20: 0.0349, diff_lr:0.001458
+2025-10-16 23:39:01,641 + epoch 40 tested, elapsed 53.94s, Recall@20: 0.0615, NDCG@20: 0.0378, diff_lr:0.001312
+2025-10-16 23:39:07,736 + epoch 45 tested, elapsed 60.04s, Recall@20: 0.0634, NDCG@20: 0.0379, diff_lr:0.001312
+2025-10-16 23:39:13,950 + epoch 50 tested, elapsed 66.25s, Recall@20: 0.0668, NDCG@20: 0.0412, diff_lr:0.001181
+2025-10-16 23:39:20,116 + epoch 55 tested, elapsed 72.42s, Recall@20: 0.0654, NDCG@20: 0.0406, diff_lr:0.001181
+2025-10-16 23:39:25,659 + epoch 60 tested, elapsed 77.96s, Recall@20: 0.0625, NDCG@20: 0.0404, diff_lr:0.001063
+2025-10-16 23:39:33,352 + epoch 65 tested, elapsed 85.65s, Recall@20: 0.0618, NDCG@20: 0.0397, diff_lr:0.001063
+2025-10-16 23:39:39,997 + epoch 70 tested, elapsed 92.30s, Recall@20: 0.0627, NDCG@20: 0.0398, diff_lr:0.000957
+2025-10-16 23:39:46,834 + epoch 75 tested, elapsed 99.13s, Recall@20: 0.0642, NDCG@20: 0.0399, diff_lr:0.000957
+2025-10-16 23:39:53,948 + epoch 80 tested, elapsed 106.25s, Recall@20: 0.0641, NDCG@20: 0.0401, diff_lr:0.000861
+2025-10-16 23:40:00,709 + epoch 85 tested, elapsed 113.01s, Recall@20: 0.0649, NDCG@20: 0.0402, diff_lr:0.000861
+2025-10-16 23:40:07,435 + epoch 90 tested, elapsed 119.74s, Recall@20: 0.0635, NDCG@20: 0.0405, diff_lr:0.000775
+2025-10-16 23:40:14,473 + epoch 95 tested, elapsed 126.77s, Recall@20: 0.0680, NDCG@20: 0.0413, diff_lr:0.000775
+2025-10-16 23:40:20,623 + epoch 100 tested, elapsed 132.92s, Recall@20: 0.0679, NDCG@20: 0.0416, diff_lr:0.000697
+2025-10-16 23:40:26,675 + epoch 105 tested, elapsed 138.98s, Recall@20: 0.0686, NDCG@20: 0.0417, diff_lr:0.000697
+2025-10-16 23:40:33,590 + epoch 110 tested, elapsed 145.89s, Recall@20: 0.0691, NDCG@20: 0.0419, diff_lr:0.000628
+2025-10-16 23:40:39,765 + epoch 115 tested, elapsed 152.07s, Recall@20: 0.0673, NDCG@20: 0.0413, diff_lr:0.000628
+2025-10-16 23:40:46,047 + epoch 120 tested, elapsed 158.35s, Recall@20: 0.0685, NDCG@20: 0.0420, diff_lr:0.000565
+2025-10-16 23:40:52,029 + epoch 125 tested, elapsed 164.33s, Recall@20: 0.0675, NDCG@20: 0.0410, diff_lr:0.000565
+2025-10-16 23:40:58,975 + epoch 130 tested, elapsed 171.28s, Recall@20: 0.0685, NDCG@20: 0.0417, diff_lr:0.000508
+2025-10-16 23:41:05,876 + epoch 135 tested, elapsed 178.18s, Recall@20: 0.0686, NDCG@20: 0.0417, diff_lr:0.000508
+2025-10-16 23:41:12,718 + epoch 140 tested, elapsed 185.02s, Recall@20: 0.0675, NDCG@20: 0.0418, diff_lr:0.000458
+2025-10-16 23:41:19,809 + epoch 145 tested, elapsed 192.11s, Recall@20: 0.0682, NDCG@20: 0.0418, diff_lr:0.000458
+2025-10-16 23:41:26,268 + epoch 150 tested, elapsed 198.57s, Recall@20: 0.0697, NDCG@20: 0.0426, diff_lr:0.000412
+2025-10-16 23:41:33,031 + epoch 155 tested, elapsed 205.33s, Recall@20: 0.0688, NDCG@20: 0.0419, diff_lr:0.000412
+2025-10-16 23:41:40,605 + epoch 160 tested, elapsed 212.91s, Recall@20: 0.0694, NDCG@20: 0.0425, diff_lr:0.000371
+2025-10-16 23:41:46,306 + epoch 165 tested, elapsed 218.61s, Recall@20: 0.0698, NDCG@20: 0.0428, diff_lr:0.000371
+2025-10-16 23:41:52,639 + epoch 170 tested, elapsed 224.94s, Recall@20: 0.0686, NDCG@20: 0.0424, diff_lr:0.000334
+2025-10-16 23:41:59,145 + epoch 175 tested, elapsed 231.45s, Recall@20: 0.0682, NDCG@20: 0.0423, diff_lr:0.000334
+2025-10-16 23:42:05,572 + epoch 180 tested, elapsed 237.87s, Recall@20: 0.0697, NDCG@20: 0.0427, diff_lr:0.000300
+2025-10-16 23:42:11,947 + epoch 185 tested, elapsed 244.25s, Recall@20: 0.0695, NDCG@20: 0.0426, diff_lr:0.000300
+2025-10-16 23:42:18,141 + epoch 190 tested, elapsed 250.44s, Recall@20: 0.0700, NDCG@20: 0.0430, diff_lr:0.000270
+2025-10-16 23:42:24,668 + epoch 195 tested, elapsed 256.97s, Recall@20: 0.0688, NDCG@20: 0.0423, diff_lr:0.000270
+2025-10-16 23:42:31,112 + epoch 200 tested, elapsed 263.41s, Recall@20: 0.0683, NDCG@20: 0.0424, diff_lr:0.000243
+2025-10-16 23:42:31,113 Best  Recall@20 0.0700, NDCG@20 0.0430 
